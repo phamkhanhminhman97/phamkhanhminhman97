@@ -1,66 +1,26 @@
-<h1 align="center">Hi, I'm PKMM</h1>
+# Phạm Khánh Minh Mẫn
 
-<p align="center">
-  <strong>TypeScript API clients, marketplace integrations, and backend tooling for e-commerce systems.</strong>
-</p>
+Backend & Systems Engineer with 5+ years building distributed APIs, PostgreSQL, and AWS production services, and author of four open-source npm clients for Southeast Asian e-commerce platforms.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=phamkhanhminhman97&color=blueviolet" alt="Profile View Count">
-</p>
+Currently pursuing a research-oriented M.Sc. in Computer Science at Danang University of Science and Technology (DUT), focusing on **verifying LLM agents**, **durable backend incident remediation**, and **systems reliability**.
 
-<p align="center">
-  <a href="
-phamkhanhminhman.com"><img src="https://img.shields.io/badge/Website-phamkhanhminhman.com-0A66C2?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.npmjs.com/~pkmm97"><img src="https://img.shields.io/badge/npm-pkmm97-CB3837?style=flat&logo=npm&logoColor=white" alt="npm"></a>
-  <a href="https://github.com/phamkhanhminhman97"><img src="https://img.shields.io/badge/GitHub-phamkhanhminhman97-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
+## Research
 
----
+- **[`recovered-or-repaired`](https://github.com/phamkhanhminhman97/recovered-or-repaired)** — *Recovered or Repaired? A Three-Round External Oracle for LLM Agents on Backend Incident Remediation* (working manuscript, under revision). Built a three-round external oracle and containerized fault-injection harness to separate durable fixes from restarts and temporary configuration workarounds across 12 backend faults and SREGym tasks.
+  - Links: [Code & Run Records](https://github.com/phamkhanhminhman97/recovered-or-repaired) · [Zenodo Archive (DOI: `10.5281/zenodo.24271570`)](https://doi.org/10.5281/zenodo.24271570) · [Project Overview & Limits](https://phamkhanhminhman.com/research#recovered-or-repaired)
 
-## About
+## Selected Open-Source Projects
 
-- 🖥️ I'm a **Backend Developer**
-- 🌱 I'm interested in **open-source projects**
-- 🔭 Currently building **TypeScript API clients** for marketplace platforms
-- 📫 Reach me at **[phamkhanhminhman97@gmail.com](mailto:phamkhanhminhman97@gmail.com)**
-- 📌 Visit my **[My website](https://phamkhanhminhman.com)**
+| Project | Summary | Links |
+|---|---|---|
+| **Marketplace Open API SDKs** | TypeScript monorepo publishing 4 npm packages (`shopee-api-client`, `tiktokshops-api-client`, `lazada-api-client`, `shopee-tiktokshops-lazada-api`) with request signing, token refresh, and typed error handling | [Monorepo](https://github.com/phamkhanhminhman97/shopee-tiktok-lazada-monorepo) · [npm (`~phamminhman10`)](https://www.npmjs.com/~phamminhman10) · [Docs](https://phamkhanhminhman.com/#packages) |
+| **BattleCatsLab** | Data and simulation platform (9,000+ generated pages) with a deterministic battle engine and server-authoritative 30 Hz realtime PvP | [Site](https://battlecatslab.fun) · [Architecture Notes](https://phamkhanhminhman.com/about) |
 
-## Featured Projects
+## Links
 
-| Project | Description |
-| --- | --- |
-| [`shopee-api-client`](https://www.npmjs.com/package/shopee-api-client) | TypeScript client for Shopee Open API v2<br><img src="https://img.shields.io/npm/v/shopee-api-client?style=flat&logo=npm&color=CB3837" alt="shopee-api-client npm version"> <img src="https://img.shields.io/npm/dm/shopee-api-client?style=flat&logo=npm&color=0A66C2" alt="shopee-api-client monthly downloads"> |
-| [`tiktokshops-api-client`](https://www.npmjs.com/package/tiktokshops-api-client) | TypeScript client for TikTok Shop Open API<br><img src="https://img.shields.io/npm/v/tiktokshops-api-client?style=flat&logo=npm&color=CB3837" alt="tiktokshops-api-client npm version"> <img src="https://img.shields.io/npm/dm/tiktokshops-api-client?style=flat&logo=npm&color=0A66C2" alt="tiktokshops-api-client monthly downloads"> |
-| [`lazada-api-client`](https://www.npmjs.com/package/lazada-api-client) | TypeScript client for Lazada Open Platform API<br><img src="https://img.shields.io/npm/v/lazada-api-client?style=flat&logo=npm&color=CB3837" alt="lazada-api-client npm version"> <img src="https://img.shields.io/npm/dm/lazada-api-client?style=flat&logo=npm&color=0A66C2" alt="lazada-api-client monthly downloads"> |
-| [`shopee-tiktokshops-lazada-api`](https://www.npmjs.com/package/shopee-tiktokshops-lazada-api) | All-in-one marketplace API client package<br><img src="https://img.shields.io/npm/v/shopee-tiktokshops-lazada-api?style=flat&logo=npm&color=CB3837" alt="shopee-tiktokshops-lazada-api npm version"> <img src="https://img.shields.io/npm/dm/shopee-tiktokshops-lazada-api?style=flat&logo=npm&color=0A66C2" alt="shopee-tiktokshops-lazada-api monthly downloads"> |
-
-## Tech Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat&logo=typescript)
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat&logo=node.js)
-![NestJS](https://img.shields.io/badge/NestJS-111827?style=flat&logo=nestjs)
-![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat&logo=nextdotjs)
-![React](https://img.shields.io/badge/React-111827?style=flat&logo=react)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat&logo=postgresql)
-![AWS](https://img.shields.io/badge/AWS-111827?style=flat&logo=amazonaws)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-111827?style=flat&logo=cloudflare)
-![npm](https://img.shields.io/badge/npm-111827?style=flat&logo=npm)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-111827?style=flat&logo=githubactions)
-![Git](https://img.shields.io/badge/Git-111827?style=flat&logo=git)
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=phamkhanhminhman97&theme=tokyonight&hide_border=true" alt="phamkhanhminhman97's GitHub Streak">
-</p>
-
----
-
-## Connect
-
-- Website: **[My website](https://phamkhanhminhman.com)**
-- Email: phamkhanhminhman97@gmail.com
-- GitHub: https://github.com/phamkhanhminhman97
-- npm: https://www.npmjs.com/~phamminhman10
+- **Website:** https://phamkhanhminhman.com
+- **ORCID:** https://orcid.org/0009-0000-5260-439X
+- **Google Scholar:** https://scholar.google.com/citations?user=HifmXh0AAAAJ
+- **LinkedIn:** https://www.linkedin.com/in/pkmm97
+- **npm:** https://www.npmjs.com/~phamminhman10
+- **Email:** phamkhanhminhman97@gmail.com
