@@ -1,26 +1,17 @@
 # Phạm Khánh Minh Mẫn
 
-Backend & Systems Engineer with 5+ years building distributed APIs, PostgreSQL, and AWS production services, and author of four open-source npm clients for Southeast Asian e-commerce platforms.
-
-Currently pursuing a research-oriented M.Sc. in Computer Science at Danang University of Science and Technology (DUT), focusing on **verifying LLM agents**, **durable backend incident remediation**, and **systems reliability**.
+Backend & systems engineer (NestJS, PostgreSQL, AWS) with 5+ years on production APIs. Master's student in Computer Science at Danang University of Science and Technology (DUT), researching how to verify the work of LLM agents on backend systems. Based in Da Nang, Vietnam.
 
 ## Research
 
-- **[`recovered-or-repaired`](https://github.com/phamkhanhminhman97/recovered-or-repaired)** — *Recovered or Repaired? A Three-Round External Oracle for LLM Agents on Backend Incident Remediation* (working manuscript, under revision). Built a three-round external oracle and containerized fault-injection harness to separate durable fixes from restarts and temporary configuration workarounds across 12 backend faults and SREGym tasks.
-  - Links: [Code & Run Records](https://github.com/phamkhanhminhman97/recovered-or-repaired) · [Zenodo Archive (DOI: `10.5281/zenodo.24271570`)](https://doi.org/10.5281/zenodo.24271570) · [Project Overview & Limits](https://phamkhanhminhman.com/research#recovered-or-repaired)
+- **[Recovered or Repaired?](https://github.com/phamkhanhminhman97/recovered-or-repaired)**: a three-round external oracle that tells durable fixes from restarts and temporary workarounds when LLM agents repair backend incidents. Working manuscript, under revision. [Zenodo](https://doi.org/10.5281/zenodo.24271570) · [Overview](https://phamkhanhminhman.com/research#recovered-or-repaired)
+- **Do Coding Agents Write Zero-Downtime Migrations?**: a pre-registered experiment (1,800 agent runs) that deploys agent-written schema migrations under live load. Manuscript in preparation. [Pre-registration (OSF)](https://doi.org/10.17605/OSF.IO/63YU2) · [Overview](https://phamkhanhminhman.com/research#agent-schema-migrations)
 
-## Selected Open-Source Projects
+## Open source
 
-| Project | Summary | Links |
-|---|---|---|
-| **Marketplace Open API SDKs** | TypeScript monorepo publishing 4 npm packages (`shopee-api-client`, `tiktokshops-api-client`, `lazada-api-client`, `shopee-tiktokshops-lazada-api`) with request signing, token refresh, and typed error handling | [Monorepo](https://github.com/phamkhanhminhman97/shopee-tiktok-lazada-monorepo) · [npm (`~phamminhman10`)](https://www.npmjs.com/~phamminhman10) · [Docs](https://phamkhanhminhman.com/#packages) |
-| **BattleCatsLab** | Data and simulation platform (9,000+ generated pages) with a deterministic battle engine and server-authoritative 30 Hz realtime PvP | [Site](https://battlecatslab.fun) · [Architecture Notes](https://phamkhanhminhman.com/about) |
+- **[Marketplace API SDKs](https://github.com/phamkhanhminhman97/shopee-tiktok-lazada-monorepo)**: TypeScript monorepo with four npm packages for Shopee, TikTok Shop and Lazada (request signing, token refresh, typed errors). [npm](https://www.npmjs.com/~phamminhman10)
+- **[BattleCatsLab](https://battlecatslab.fun)**: data and simulation site for a mobile game, with a deterministic battle engine and server-authoritative realtime PvP.
 
-## Links
+## Contact
 
-- **Website:** https://phamkhanhminhman.com
-- **ORCID:** https://orcid.org/0009-0000-5260-439X
-- **Google Scholar:** https://scholar.google.com/citations?user=HifmXh0AAAAJ
-- **LinkedIn:** https://www.linkedin.com/in/pkmm97
-- **npm:** https://www.npmjs.com/~phamminhman10
-- **Email:** phamkhanhminhman97@gmail.com
+[Website](https://phamkhanhminhman.com) · [ORCID](https://orcid.org/0009-0000-5260-439X) · [Google Scholar](https://scholar.google.com/citations?user=HifmXh0AAAAJ) · [LinkedIn](https://www.linkedin.com/in/pkmm97) · phamkhanhminhman97@gmail.com
